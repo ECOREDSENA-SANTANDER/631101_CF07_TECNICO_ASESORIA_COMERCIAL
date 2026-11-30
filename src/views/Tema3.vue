@@ -35,7 +35,7 @@
               .tarjeta.bg-white.p-4.p-lg-5.h-100
                 TarjetaAudio.color-acento-botones.mb-0(
                 texto="PÓDCAST: Cómo recuperar la confianza de un cliente después de una mala experiencia"
-                :audio="require_src('@/assets/actividad/audio/end-game-success.mp3')"
+                :audio="require_src('@/assets/actividad/audio/Podcast_CF7-631101_Tecnico_Asesoria_comercial.mp3')"
               ).mb-0
                 p.mb-0 
 
