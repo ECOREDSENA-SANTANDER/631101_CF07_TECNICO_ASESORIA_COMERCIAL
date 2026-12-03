@@ -134,7 +134,7 @@
 
     p.mb-4(data-aos="fade-left") Los servicios postventa pueden clasificarse según las necesidades que atienden y los beneficios que ofrecen al cliente después de realizar una compra. Cada tipo cumple una función específica y puede aplicarse de manera independiente o complementaria, dependiendo de las características del producto, del servicio y de las políticas de la organización.
 
-    p.mb-5(data-aos="fade-right") Los principales tipos de servicios postventa son los siguientes
+    p.mb-5(data-aos="fade-right") Los principales tipos de servicios postventa son los siguientes:
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-12

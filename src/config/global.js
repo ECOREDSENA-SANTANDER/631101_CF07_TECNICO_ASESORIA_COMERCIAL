@@ -210,7 +210,7 @@ export default {
   referencias: [
     {
       referencia:
-        'Artal Castells, M. (2010). Dirección de ventas: Organización del departamento de ventas y gestión de vendedores (9.ª ed.). ESIC Editorial.',
+        'Artal Castells, M. (2010). Dirección de ventas: organización del departamento de ventas y gestión de vendedores (9.ª ed.). ESIC Editorial.',
       link: '',
     },
     {
@@ -239,7 +239,7 @@ export default {
     },
     {
       referencia:
-        'Ramirez, A. (2019). ¿Qué elementos componen la postventa? InformaBTL.',
+        'Ramírez, A. (2019). ¿Qué elementos componen la postventa? InformaBTL.',
       link: '',
     },
     {
@@ -250,7 +250,7 @@ export default {
     {
       referencia:
         'Zendesk. (2023). ¿Qué es atención al cliente? Guía introductoria con infografía.',
-      link: 'https://www.zendesk.com.mx/blog/customer-service/atencion-al-cliente/',
+      link: '',
     },
   ],
   creditos: [
@@ -276,7 +276,7 @@ export default {
         {
           nombre: 'Javier del Carmen Martínez Pérez',
           cargo: 'Instructor técnico',
-          centro: 'Centro de Comercio y Servicio - Regional Bolívar',
+          centro: 'Centro de Comercio y Servicios - Regional Bolívar',
         },
         {
           nombre: 'Sandra Paola Morales Páez',
@@ -289,7 +289,7 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Julian Fernando Vanegas Vega',
+          nombre: 'Julián Fernando Vanegas Vega',
           cargo: 'Diseñador de contenidos',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -309,12 +309,12 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: '',
-          cargo: 'Validadora de recursos educativos digitales',
+          nombre: 'Yineth Ibette González Quintero',
+          cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: '',
+          nombre: 'Sandra Liliana Cristancho Cruz',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro Agroturístico - Regional Santander',
         },

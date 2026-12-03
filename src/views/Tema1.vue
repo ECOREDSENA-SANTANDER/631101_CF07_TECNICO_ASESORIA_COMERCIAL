@@ -267,7 +267,7 @@
                 td Instalar y verificar tres equipos adquiridos por clientes.
                 td Técnico de instalación
                 td 6 horas
-                td Cumplimiento del tiempo programado
+                td Cumplimiento del tiempo programado.
               tr
                 td Mantenimiento
                 td Revisar el funcionamiento y reemplazar un componente cuando corresponda.
@@ -390,7 +390,7 @@
         li.d-flex
           .lista-ol--cuadro__vineta
             span f
-          p.mb-0 #[b Verificar la prestación del servicio:] comprobar que las actividades se hayan bejecutado y que los compromisos adquiridos se hayan cumplido.
+          p.mb-0 #[b Verificar la prestación del servicio:] comprobar que las actividades se hayan ejecutado y que los compromisos adquiridos se hayan cumplido.
         .br
 
     .tit-doble.mb-5(data-aos="fade-right")

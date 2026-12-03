@@ -22,7 +22,7 @@
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-7
         p.mb-4 Cuando un cliente manifiesta insatisfacción por las condiciones del producto recibido, retrasos en la entrega o dificultades con la solución de una solicitud, el asesor debe mantener una actitud respetuosa y orientada a la solución. Para ello, es importante permitir que el cliente explique su situación sin interrupciones, comprender el motivo de su inconformidad y evitar expresiones que puedan generar discusiones o aumentar el conflicto.
-        p.mb-0 Para complementar los conocimientos desarrollados en este componente formativo, se invita a visitar el pódcast; un recurso que permitirá comprender la importancia de gestionar adecuadamente las inconformidades, mantener una comunicación oportuna y fortalecer la relación con el cliente mediante un servicio postventa responsable y orientado a la solución.
+        p.mb-0 Para complementar los conocimientos desarrollados en este componente formativo, se invita a visitar el pódcast, un recurso que permitirá comprender la importancia de gestionar adecuadamente las inconformidades, mantener una comunicación oportuna y fortalecer la relación con el cliente mediante un servicio postventa responsable y orientado a la solución.
       .col-lg-5.d-none.d-lg-block
         img.mb-0(src="@/assets/curso/tema3/2.png")
 
@@ -34,7 +34,7 @@
             .tarjeta.color-primario.p-4.rounded-0.h-100
               .tarjeta.bg-white.p-4.p-lg-5.h-100
                 TarjetaAudio.color-acento-botones.mb-0(
-                texto="PÓDCAST: Cómo recuperar la confianza de un cliente después de una mala experiencia"
+                texto="Pódcast: cómo recuperar la confianza de un cliente después de una mala experiencia"
                 :audio="require_src('@/assets/actividad/audio/Podcast_CF7-631101_Tecnico_Asesoria_comercial.mp3')"
               ).mb-0
                 p.mb-0 
@@ -84,8 +84,7 @@
                 td “Le explicaré las opciones disponibles de acuerdo con las condiciones de su compra”.
     
     .cajon.color-acento-bo.p-4.mb-0(data-aos="fade-right")
-      h4.mb-4 Nota
-      p.mb-0 Las expresiones recomendadas son ejemplos de buena comunicación que permiten atender las inconformidades de los clientes con respeto, claridad y responsabilidad, de acuerdo con las políticas y los procedimientos establecidos por la empresa.
+      p.mb-0 #[b Nota.] Las expresiones recomendadas son ejemplos de buena comunicación que permiten atender las inconformidades de los clientes con respeto, claridad y responsabilidad, de acuerdo con las políticas y los procedimientos establecidos por la empresa.
 
 
     separador
@@ -98,7 +97,7 @@
       .col-lg-7
         p.mb-4 El seguimiento al cliente es una actividad que permite mantener la comunicación después de realizar una venta, con el propósito de conocer su experiencia, identificar posibles dificultades y brindar orientación cuando sea necesario.
         p.mb-4 Esta actividad debe desarrollarse de manera oportuna y respetuosa, teniendo en cuenta las características del producto o servicio, las necesidades del cliente y los canales de comunicación autorizados.
-        p.mb-0 La evaluación del servicio postventa permite identificar dificultades y establecer oportunidades de mejora en la atención al cliente. A continuación, se presenta una infografía interactiva:
+        p.mb-0 Las acciones de seguimiento permiten identificar dificultades y establecer oportunidades de mejora en la atención al cliente. A continuación, se presentan las principales acciones de seguimiento:
       
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-12
