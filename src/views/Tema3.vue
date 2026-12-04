@@ -14,14 +14,14 @@
             :style="{'background-image': `url(${require_src('@/assets/curso/tema3 /1.png')})`}"
           )
           .bloque-texto-g__texto.p-lg-5.p-md-4.p-4
-            p.mb-0 La atención postventa requiere que el asesor comercial actúe con responsabilidad, profesionalismo y respeto frente a las diferentes situaciones que pueden presentarse después de una compra. Para ofrecer un servicio de calidad, es fundamental que conozca los procedimientos establecidos por la empresa y desarrolle habilidades de comunicación, escucha activa y resolución de conflictos, que le permitan atender las necesidades del cliente y proporcionar respuestas claras y oportunas.
+            p.mb-0 El servicio postventa requiere que el asesor comercial actúe con responsabilidad, profesionalismo y respeto ante las diferentes situaciones que puedan surgir después de una compra. Para garantizar una atención de calidad, es fundamental conocer los procedimientos establecidos por la empresa y desarrollar habilidades de comunicación asertiva, escucha activa y resolución de conflictos. 
             br 
             br 
-            p.mb-0 Las buenas prácticas en el servicio postventa comprenden los comportamientos y las acciones que orientan la atención al cliente, especialmente cuando se presentan inquietudes, solicitudes o inconformidades relacionadas con los productos o servicios adquiridos. Su aplicación contribuye a prevenir malentendidos, facilitar la solución de dificultades y fortalecer la confianza del cliente en la empresa.
+            p.mb-0 Las buenas prácticas comprenden un conjunto de comportamientos y acciones orientados a gestionar eficazmente las inquietudes, solicitudes e inconformidades relacionadas con los productos o servicios adquiridos. Su implementación favorece la prevención de malentendidos, la generación de respuestas claras y oportunas, el fortalecimiento de la confianza y la fidelización del cliente. 
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-7
-        p.mb-4 Cuando un cliente manifiesta insatisfacción por las condiciones del producto recibido, retrasos en la entrega o dificultades con la solución de una solicitud, el asesor debe mantener una actitud respetuosa y orientada a la solución. Para ello, es importante permitir que el cliente explique su situación sin interrupciones, comprender el motivo de su inconformidad y evitar expresiones que puedan generar discusiones o aumentar el conflicto.
+        p.mb-4 Ante situaciones de insatisfacción relacionadas con las condiciones del producto recibido, los retrasos en la entrega o las dificultades en la gestión de una solicitud, el asesor debe mantener una actitud empática y conciliadora. Para ello, es importante permitir que el cliente exprese su situación sin interrupciones, identificar las causas de su inconformidad, evitar expresiones que intensifiquen el conflicto y ofrecer alternativas de solución acordes con las políticas de la organización. 
         p.mb-0 Para complementar los conocimientos desarrollados en este componente formativo, se invita a visitar el pódcast, un recurso que permitirá comprender la importancia de gestionar adecuadamente las inconformidades, mantener una comunicación oportuna y fortalecer la relación con el cliente mediante un servicio postventa responsable y orientado a la solución.
       .col-lg-5.d-none.d-lg-block
         img.mb-0(src="@/assets/curso/tema3/2.png")
